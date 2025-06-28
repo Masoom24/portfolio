@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Masoom Yadav | Frontend Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
     <link
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
       rel="stylesheet"
@@ -13,88 +13,337 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <style>
+            /* Only keeping essential animations */
+            @keyframes float {
+              0%,
+              100% {
+                transform: translateY(0);
+              }
+              50% {
+                transform: translateY(-20px);
+              }
+            }
+
+            @keyframes bounce {
+              0%,
+              20%,
+              50%,
+              80%,
+              100% {
+                transform: translateY(0);
+              }
+              40% {
+                transform: translateY(-10px);
+              }
+              60% {
+                transform: translateY(-5px);
+              }
+            }
+
+            .hero::before {
+              content: "";
+              position: absolute;
+              top: 0;
+              left: 0;
+              right: 0;
+              bottom: 0;
+              background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(255,255,255,0.05)" points="0,0 1000,300 1000,1000 0,700"/></svg>');
+              pointer-events: none;
+            }
+
+            .floating-icon {
+              animation: float 3s ease-in-out infinite;
+              animation-delay: var(--delay);
+            }
+
+            .nav-link::after {
+              content: "";
+              position: absolute;
+              bottom: -5px;
+              left: 0;
+              width: 0;
+              height: 2px;
+              background: #000000;
+              transition: width 0.3s ease;
+            }
+
+            .nav-link:hover::after,
+            .nav-link.active::after {
+              width: 100%;
+            }
+      /*
+            /* .skill-progress {
+              transition: width 2s ease-out; */
+            } */
+
+            .highlight {
+              background: linear-gradient(135deg, #ffd700, #ffed4e);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+              background-clip: text;
+            }
+
+            /* Timeline specific styles */
+            .timeline::before {
+              content: "";
+              position: absolute;
+              left: 50%;
+              top: 0;
+              bottom: 0;
+              width: 2px;
+              background: #e5e7eb;
+              transform: translateX(-50%);
+            }
+
+            .marker {
+              position: absolute;
+              top: 0;
+              width: 16px;
+              height: 16px;
+              background: #000000;
+              border-radius: 50%;
+              border: 4px solid white;
+              box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            }
+
+            .item:nth-child(odd) .marker {
+              right: -8px;
+            }
+
+            .item:nth-child(even) .marker {
+              left: -8px;
+            }
+
+            /* Responsive timeline */
+            @media (max-width: 768px) {
+              .timeline::before {
+                left: 20px;
+              }
+
+              .item {
+                width: 100%;
+                left: 0 !important;
+                padding-left: 60px !important;
+                padding-right: 0 !important;
+                text-align: left !important;
+              }
+
+              .marker {
+                left: 12px !important;
+                right: auto !important;
+              }
+            }
+    </style>
   </head>
-  <body>
+  <body class="font-sans text-gray-800 bg-white">
     <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-      <div class="nav-container">
+    <nav
+      class="fixed top-0 w-full bg-white/95 backdrop-blur border-b border-gray-200 z-50 transition-all duration-300"
+      id="nav"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 h-[70px] flex justify-between items-center"
+      >
         <div class="nav-logo">
-          <h2>Masoom Yadav</h2>
+          <h2
+            class="text-xl font-bold bg-gradient-to-r from-black to-[#14b8a6] bg-clip-text text-transparent"
+          >
+            Masoom Yadav
+          </h2>
         </div>
-        <ul class="nav-menu" id="nav-menu">
+        <ul class="hidden md:flex gap-6" id="nav-menu">
           <li class="nav-item">
-            <a href="#home" class="nav-link">Home</a>
+            <a
+              href="#home"
+              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
+              >Home</a
+            >
           </li>
           <li class="nav-item">
-            <a href="#about" class="nav-link">About</a>
+            <a
+              href="#about"
+              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
+              >About</a
+            >
           </li>
           <li class="nav-item">
-            <a href="#skills" class="nav-link">Skills</a>
+            <a
+              href="#skills"
+              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
+              >Skills</a
+            >
           </li>
           <li class="nav-item">
-            <a href="#projects" class="nav-link">Projects</a>
+            <a
+              href="#projects"
+              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
+              >Projects</a
+            >
           </li>
           <li class="nav-item">
-            <a href="#experience" class="nav-link">Experience</a>
+            <a
+              href="#experience"
+              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
+              >Experience</a
+            >
           </li>
           <li class="nav-item">
-            <a href="#education" class="nav-link">Education</a>
+            <a
+              href="#education"
+              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
+              >Education</a
+            >
           </li>
           <li class="nav-item">
-            <a href="#contact" class="nav-link">Contact</a>
+            <a
+              href="#contact"
+              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
+              >Contact</a
+            >
           </li>
         </ul>
-        <div class="nav-toggle" id="mobile-menu">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
+        <div
+          class="md:hidden flex flex-col gap-1 cursor-pointer"
+          id="mobile-menu-button"
+        >
+          <span
+            class="w-6 h-0.5 bg-gray-800 rounded transition-all duration-300"
+          ></span>
+          <span
+            class="w-6 h-0.5 bg-gray-800 rounded transition-all duration-300"
+          ></span>
+          <span
+            class="w-6 h-0.5 bg-gray-800 rounded transition-all duration-300"
+          ></span>
         </div>
       </div>
-    </nav>
 
+      <!-- Mobile Menu (hidden by default) -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden absolute top-[70px] left-0 w-full bg-white shadow-md py-4 px-6 transition-all duration-300"
+      >
+        <ul class="flex flex-col gap-4">
+          <li>
+            <a
+              href="#home"
+              class="block py-2 font-medium text-gray-800 transition-all duration-300 hover:text-[#14b8a6]"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#about"
+              class="block py-2 font-medium text-gray-800 transition-all duration-300 hover:text-[#14b8a6]"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="#skills"
+              class="block py-2 font-medium text-gray-800 transition-all duration-300 hover:text-[#14b8a6]"
+              >Skills</a
+            >
+          </li>
+          <li>
+            <a
+              href="#projects"
+              class="block py-2 font-medium text-gray-800 transition-all duration-300 hover:text-[#14b8a6]"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a
+              href="#experience"
+              class="block py-2 font-medium text-gray-800 transition-all duration-300 hover:text-[#14b8a6]"
+              >Experience</a
+            >
+          </li>
+          <li>
+            <a
+              href="#education"
+              class="block py-2 font-medium text-gray-800 transition-all duration-300 hover:text-[#14b8a6]"
+              >Education</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="block py-2 font-medium text-gray-800 transition-all duration-300 hover:text-[#14b8a6]"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
     <!-- Hero Section -->
-    <section id="home" class="hero">
-      <div class="hero-container">
-        <div class="hero-content">
-          <div class="hero-text">
-            <h1 class="hero-title">
+    <section
+      id="home"
+      class="min-h-screen flex items-center relative overflow-hidden bg-gradient-to-br from-[#667eea] to-[#764ba2]"
+    >
+      <div class="max-w-6xl mx-auto px-4 w-full">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div class="hero-text text-white animate-[slideInLeft_1s_ease-out]">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4 leading-tight">
               Hello, I'm <span class="highlight">Masoom Yadav</span>
             </h1>
-            <!-- <div class="hero-subtitle">
-              <span class="typing-text"></span>
-              <span class="cursor">|</span>
-            </div> -->
-            <p class="hero-description">
+            <p class="text-lg md:text-xl mb-8 opacity-90 leading-relaxed">
               A passionate Frontend Developer skilled in React, Next.js, and
               UI/UX Design, dedicated to creating responsive and scalable web
               applications.
             </p>
-            <div class="hero-buttons">
-              <a href="#projects" class="btn btn-primary">View My Work</a>
-              <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            <div class="flex gap-4 flex-wrap">
+              <a
+                href="#projects"
+                class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-black to-[#4f46e5] text-white font-medium rounded-md shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+              >
+                View My Work
+              </a>
+              <a
+                href="#contact"
+                class="inline-flex items-center gap-2 px-6 py-3 bg-transparent text-black font-medium rounded-md border-2 border-black hover:bg-black hover:text-white hover:-translate-y-0.5 transition-all duration-300"
+              >
+                Get In Touch
+              </a>
             </div>
           </div>
-          <div class="hero-image">
-            <div class="profile-card">
+          <div
+            class="hero-image animate-[slideInRight_1s_ease-out] flex justify-center"
+          >
+            <div
+              class="relative w-64 h-64 md:w-72 md:h-72 bg-white/10 rounded-full flex items-center justify-center backdrop-blur border-2 border-white/20"
+            >
               <div class="profile-avatar">
-                <!-- <i class="fas fa-user"></i> -->
                 <img
-                  class="profile-photo"
+                  class="w-36 h-36 object-cover rounded-full border-2 border-gray-300"
                   src="masoom yadav.jpeg"
                   alt="Masoom Yadav"
                 />
               </div>
-              <div class="floating-icons">
-                <div class="floating-icon" style="--delay: 0s">
+              <div class="w-full h-full absolute">
+                <div
+                  class="floating-icon absolute w-14 h-14 bg-white/10 rounded-full flex items-center justify-center text-2xl text-white backdrop-blur"
+                  style="--delay: 0s; top: 10%; right: 10%"
+                >
                   <i class="fab fa-react"></i>
                 </div>
-                <div class="floating-icon" style="--delay: 1s">
+                <div
+                  class="floating-icon absolute w-14 h-14 bg-white/10 rounded-full flex items-center justify-center text-2xl text-white backdrop-blur"
+                  style="--delay: 1s; bottom: 10%; left: 10%"
+                >
                   <i class="fab fa-js"></i>
                 </div>
-                <div class="floating-icon" style="--delay: 2s">
+                <div
+                  class="floating-icon absolute w-14 h-14 bg-white/10 rounded-full flex items-center justify-center text-2xl text-white backdrop-blur"
+                  style="--delay: 2s; top: 50%; right: -10%"
+                >
                   <i class="fab fa-node-js"></i>
                 </div>
-                <div class="floating-icon" style="--delay: 0.5s">
+                <div
+                  class="floating-icon absolute w-14 h-14 bg-white/10 rounded-full flex items-center justify-center text-2xl text-white backdrop-blur"
+                  style="--delay: 0.5s; bottom: 30%; right: 20%"
+                >
                   <i class="fab fa-html5"></i>
                 </div>
               </div>
@@ -102,23 +351,27 @@
           </div>
         </div>
       </div>
-      <div class="scroll-indicator">
-        <div class="scroll-arrow">
+      <div
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-[bounce_2s_infinite]"
+      >
+        <div class="scroll-arrow text-white text-xl opacity-70">
           <i class="fas fa-chevron-down"></i>
         </div>
       </div>
     </section>
 
     <!-- About Section -->
-    <section id="about" class="about">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">About Me</h2>
-          <div class="section-line"></div>
+    <section id="about" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4 relative">About Me</h2>
+          <div
+            class="w-16 h-1 bg-gradient-to-r from-black to-[#14b8a6] mx-auto rounded mb-8"
+          ></div>
         </div>
-        <div class="about-content">
-          <div class="about-text">
-            <p class="about-description">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
+          <div class="md:col-span-2">
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
               I am a Computer Science graduate with a passion for building
               responsive and scalable frontend applications using modern
               frameworks and tools. With experience in the MERN stack and modern
@@ -127,11 +380,15 @@
             </p>
           </div>
           <div class="about-image">
-            <div class="about-card">
+            <div
+              class="bg-white p-8 rounded-xl shadow-md text-center transition-all duration-300 hover:-translate-y-2.5"
+            >
               <div class="card-content">
-                <i class="fas fa-code"></i>
-                <h3>Frontend Development</h3>
-                <p>Creating beautiful and functional user interfaces</p>
+                <i class="fas fa-code text-5xl text-black mb-4"></i>
+                <h3 class="text-xl font-semibold mb-2">Frontend Development</h3>
+                <p class="text-gray-600">
+                  Creating beautiful and functional user interfaces
+                </p>
               </div>
             </div>
           </div>
@@ -140,109 +397,181 @@
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="skills">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Skills & Technologies</h2>
-          <div class="section-line"></div>
+    <section id="skills" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">Skills & Technologies</h2>
+          <div
+            class="w-16 h-1 bg-gradient-to-r from-black to-[#14b8a6] mx-auto rounded mb-8"
+          ></div>
         </div>
-        <div class="skills-content">
+        <div class="grid gap-12">
           <div class="skill-category">
-            <h3 class="category-title">Frontend Technologies</h3>
-            <div class="skills-grid">
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-html5"></i>
+            <h3 class="text-2xl font-semibold text-center mb-6">
+              Frontend Technologies
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fab fa-html5 text-5xl text-black"></i>
                 </div>
-                <h4>HTML5</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="95"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-css3-alt"></i>
-                </div>
-                <h4>CSS3</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="90"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-js"></i>
-                </div>
-                <h4>JavaScript</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="85"></div>
+                <h4 class="text-lg font-semibold text-center mb-4">HTML5</h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[95%]"
+                  ></div> -->
                 </div>
               </div>
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-react"></i>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fab fa-css3-alt text-5xl text-black"></i>
                 </div>
-                <h4>React.js</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="88"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fas fa-rocket"></i>
-                </div>
-                <h4>Next.js</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="82"></div>
+                <h4 class="text-lg font-semibold text-center mb-4">CSS3</h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[90%]"
+                  ></div> -->
                 </div>
               </div>
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fas fa-wind"></i>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fab fa-js text-5xl text-black"></i>
                 </div>
-                <h4>Tailwind CSS</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="90"></div>
+                <h4 class="text-lg font-semibold text-center mb-4">
+                  JavaScript
+                </h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[85%]"
+                  ></div> -->
+                </div>
+              </div>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fab fa-react text-5xl text-black"></i>
+                </div>
+                <h4 class="text-lg font-semibold text-center mb-4">React.js</h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[88%]"
+                  ></div> -->
+                </div>
+              </div>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fas fa-rocket text-5xl text-black"></i>
+                </div>
+                <h4 class="text-lg font-semibold text-center mb-4">Next.js</h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[82%]"
+                  ></div> -->
+                </div>
+              </div>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fas fa-wind text-5xl text-black"></i>
+                </div>
+                <h4 class="text-lg font-semibold text-center mb-4">
+                  Tailwind CSS
+                </h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[90%]"
+                  ></div> -->
                 </div>
               </div>
             </div>
           </div>
           <div class="skill-category">
-            <h3 class="category-title">Backend & Tools</h3>
-            <div class="skills-grid">
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-node-js"></i>
+            <h3 class="text-2xl font-semibold text-center mb-6">
+              Backend & Tools
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fab fa-node-js text-5xl text-black"></i>
                 </div>
-                <h4>Node.js</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="80"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fas fa-server"></i>
-                </div>
-                <h4>Express.js</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="75"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fas fa-database"></i>
-                </div>
-                <h4>MongoDB</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="70"></div>
+                <h4 class="text-lg font-semibold text-center mb-4">Node.js</h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[80%]"
+                  ></div> -->
                 </div>
               </div>
-              <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-git-alt"></i>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fas fa-server text-5xl text-black"></i>
                 </div>
-                <h4>Git</h4>
-                <div class="skill-bar">
-                  <div class="skill-progress" data-width="85"></div>
+                <h4 class="text-lg font-semibold text-center mb-4">
+                  Express.js
+                </h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[75%]"
+                  ></div> -->
+                </div>
+              </div>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fas fa-database text-5xl text-black"></i>
+                </div>
+                <h4 class="text-lg font-semibold text-center mb-4">MongoDB</h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[70%]"
+                  ></div> -->
+                </div>
+              </div>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fab fa-git-alt text-5xl text-black"></i>
+                </div>
+                <h4 class="text-lg font-semibold text-center mb-4">Git</h4>
+                <div
+                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
+                >
+                  <!-- <div
+                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[85%]"
+                  ></div> -->
                 </div>
               </div>
             </div>
@@ -252,182 +581,256 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects" class="projects">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Featured Projects</h2>
-          <div class="section-line"></div>
+    <section id="projects" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">Featured Projects</h2>
+          <div
+            class="w-16 h-1 bg-gradient-to-r from-black to-[#14b8a6] mx-auto rounded mb-8"
+          ></div>
         </div>
-        <div class="projects-grid">
-          <div class="project-card">
-            <div class="project-image">
-              <div class="project-overlay">
-                <div class="project-links">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div
+            class="project-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
+          >
+            <div
+              class="project-image relative h-48 bg-gradient-to-r from-black to-[#14b8a6] flex items-center justify-center overflow-hidden"
+            >
+              <div
+                class="project-overlay absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
+              >
+                <div class="project-links flex gap-4">
                   <a
                     href="https://staffing-sigma.vercel.app/"
-                    class="project-link"
-                    aria-label="View project"
-                  >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                  <a
-                    href="https://github.com/Masoom24/staffing-"
-                    class="project-link"
+                    class="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white transition-all duration-300 hover:bg-[#14b8a6] hover:scale-110"
                     aria-label="View code"
                   >
                     <i class="fab fa-github"></i>
                   </a>
                 </div>
               </div>
-              <div class="project-placeholder">
+              <div class="project-placeholder text-5xl text-white/80">
                 <i class="fas fa-briefcase"></i>
               </div>
             </div>
-            <div class="project-content">
-              <h3 class="project-title">Job Seeker Platform</h3>
-              <p class="project-description">
+            <div class="project-content p-6">
+              <h3 class="project-title text-xl font-semibold mb-2">
+                Job Seeker Platform
+              </h3>
+              <p class="project-description text-gray-600 mb-4">
                 Built a responsive job-seeking platform using Vite, Tailwind CSS
                 & DaisyUI. Developed key UI components like homepage, listings,
                 cart, etc.
               </p>
-              <div class="project-tech">
-                <span class="tech-tag">React.js</span>
-                <span class="tech-tag">Tailwind CSS</span>
-                <span class="tech-tag">DaisyUI</span>
+              <div class="project-tech flex flex-wrap gap-2">
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >React.js</span
+                >
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >DaisyUI</span
+                >
               </div>
             </div>
           </div>
 
-          <div class="project-card">
-            <div class="project-image">
-              <div class="project-overlay">
-                <div class="project-links">
+          <div
+            class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
+          >
+            <div
+              class="relative h-48 bg-gradient-to-r from-black to-[#14b8a6] flex items-center justify-center overflow-hidden"
+            >
+              <div
+                class="absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
+              >
+                <div class="flex gap-4">
                   <a
                     href="https://typing-test-delta-two.vercel.app/"
-                    class="project-link"
-                    aria-label="View project"
-                  >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                  <a
-                    href="https://github.com/Masoom24/Typing-test"
-                    class="project-link"
+                    class="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white transition-all duration-300 hover:bg-[#14b8a6] hover:scale-110"
                     aria-label="View code"
                   >
                     <i class="fab fa-github"></i>
                   </a>
                 </div>
               </div>
-              <div class="project-placeholder">
+              <div class="project-placeholder text-5xl text-white/80">
                 <i class="fas fa-keyboard"></i>
               </div>
             </div>
-            <div class="project-content">
-              <h3 class="project-title">Real Time Typing Test</h3>
-              <p class="project-description">
+            <div class="project-content p-6">
+              <h3 class="project-title text-xl font-semibold mb-2">
+                Real Time Typing Test
+              </h3>
+              <p class="project-description text-gray-600 mb-4">
                 Typing speed test with real-time WPM, accuracy, and feedback
                 using Next.js + Tailwind CSS.
               </p>
-              <div class="project-tech">
-                <span class="tech-tag">Next.js</span>
-                <span class="tech-tag">Tailwind CSS</span>
-                <span class="tech-tag">JavaScript</span>
+              <div class="project-tech flex flex-wrap gap-2">
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >Next.js</span
+                >
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >JavaScript</span
+                >
               </div>
             </div>
           </div>
 
-          <div class="project-card">
-            <div class="project-image">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="project-link" aria-label="View project">
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                  <a href="#" class="project-link" aria-label="View code">
+          <div
+            class="project-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
+          >
+            <div
+              class="project-image relative h-48 bg-gradient-to-r from-black to-[#14b8a6] flex items-center justify-center overflow-hidden"
+            >
+              <div
+                class="project-overlay absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
+              >
+                <div class="project-links flex gap-4">
+                  <a
+                    href="https://the-plant-p8bn.vercel.app/"
+                    class="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white transition-all duration-300 hover:bg-[#14b8a6] hover:scale-110"
+                    aria-label="View code"
+                  >
                     <i class="fab fa-github"></i>
                   </a>
                 </div>
               </div>
-              <div class="project-placeholder">
+              <div class="project-placeholder text-5xl text-white/80">
                 <i class="fas fa-tasks"></i>
               </div>
             </div>
-            <div class="project-content">
-              <h3 class="project-title">Task Manager</h3>
-              <p class="project-description">
+            <div class="project-content p-6">
+              <h3 class="project-title text-xl font-semibold mb-2">
+                Task Manager
+              </h3>
+              <p class="project-description text-gray-600 mb-4">
                 Developed a task manager with state management, reusable
                 components, and workflow features.
               </p>
-              <div class="project-tech">
-                <span class="tech-tag">React.js</span>
-                <span class="tech-tag">CSS3</span>
-                <span class="tech-tag">LocalStorage</span>
+              <div class="project-tech flex flex-wrap gap-2">
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >React.js</span
+                >
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >CSS3</span
+                >
+                <span
+                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >LocalStorage</span
+                >
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-
     <!-- Experience Section -->
-    <section id="experience" class="experience">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Professional Experience</h2>
-          <div class="section-line"></div>
+    <section id="experience" class="py-16 bg-gray-100">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">Professional Experience</h2>
+          <div
+            class="w-16 h-1 bg-gradient-to-r from-black to-[#14b8a6] mx-auto rounded mb-8"
+          ></div>
         </div>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-date">Mar 2025 – May 2025</div>
-              <h3 class="timeline-title">Frontend Developer</h3>
-              <h4 class="timeline-company">Media Tech Temple</h4>
-              <p class="timeline-description">
-                Developed 70% of UI using Next.js, Tailwind, DaisyUI and ShadCn.
-                Built typing test feature improving engagement by 35%.
-              </p>
-              <div class="timeline-skills">
-                <span class="skill-tag">Next.js</span>
-                <span class="skill-tag">Tailwind CSS</span>
-                <span class="skill-tag">ShadCn</span>
-              </div>
+
+        <div class="flex flex-wrap justify-center gap-8">
+          <!-- Card 1 -->
+          <div
+            class="w-full md:w-[300px] bg-white p-6 rounded-lg shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+          >
+            <div class="text-black font-semibold text-sm mb-2">
+              Mar 2025 – May 2025
+            </div>
+            <h3 class="text-lg font-semibold mb-1">Frontend Developer</h3>
+            <h4 class="text-gray-600 mb-3">Media Tech Temple</h4>
+            <p class="text-gray-600 mb-3 leading-relaxed">
+              Developed 70% of UI using Next.js, Tailwind, DaisyUI and ShadCn.
+              Built typing test feature improving engagement by 35%.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >Next.js</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >Tailwind CSS</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >ShadCn</span
+              >
             </div>
           </div>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-date">Dec 2024 – Feb 2025</div>
-              <h3 class="timeline-title">Frontend Intern</h3>
-              <h4 class="timeline-company">The SKY INFORMATION TECH</h4>
-              <p class="timeline-description">
-                Frontend Intern: Built features, integrated APIs, improved UI &
-                performance.
-              </p>
-              <div class="timeline-skills">
-                <span class="skill-tag">React.js</span>
-                <span class="skill-tag">API Integration</span>
-                <span class="skill-tag">Performance</span>
-              </div>
+          <!-- Card 2 -->
+          <div
+            class="w-full md:w-[300px] bg-white p-6 rounded-lg shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+          >
+            <div class="text-black font-semibold text-sm mb-2">
+              Dec 2024 – Feb 2025
+            </div>
+            <h3 class="text-lg font-semibold mb-1">Frontend Intern</h3>
+            <h4 class="text-gray-600 mb-3">The SKY INFORMATION TECH</h4>
+            <p class="text-gray-600 mb-3 leading-relaxed">
+              Built features, integrated APIs, improved UI & performance.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >React.js</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >API Integration</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >Performance</span
+              >
             </div>
           </div>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-date">Apr 2024 – Oct 2024</div>
-              <h3 class="timeline-title">MERN Stack Intern</h3>
-              <h4 class="timeline-company">Universal Informatics</h4>
-              <p class="timeline-description">
-                MERN Stack Intern: Developed frontend with React.js, integrated
-                with Node.js & Express.js backend.
-              </p>
-              <div class="timeline-skills">
-                <span class="skill-tag">React.js</span>
-                <span class="skill-tag">Node.js</span>
-                <span class="skill-tag">Express.js</span>
-              </div>
+          <!-- Card 3 -->
+          <div
+            class="w-full md:w-[300px] bg-white p-6 rounded-lg shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+          >
+            <div class="text-black font-semibold text-sm mb-2">
+              Apr 2024 – Oct 2024
+            </div>
+            <h3 class="text-lg font-semibold mb-1">MERN Stack Intern</h3>
+            <h4 class="text-gray-600 mb-3">Universal Informatics</h4>
+            <p class="text-gray-600 mb-3 leading-relaxed">
+              Developed frontend with React.js, integrated with Node.js &
+              Express.js backend.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >React.js</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >Node.js</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >Express.js</span
+              >
             </div>
           </div>
         </div>
@@ -435,24 +838,34 @@
     </section>
 
     <!-- Education Section -->
-    <section id="education" class="education">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Education</h2>
-          <div class="section-line"></div>
+    <section id="education" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">Education</h2>
+          <div
+            class="w-16 h-1 bg-gradient-to-r from-black to-[#14b8a6] mx-auto rounded mb-8"
+          ></div>
         </div>
-        <div class="education-content">
-          <div class="education-card">
-            <div class="education-icon">
+        <div class="flex justify-center">
+          <div
+            class="bg-white p-8 rounded-xl shadow-md flex items-center gap-6 max-w-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+          >
+            <div class="text-6xl text-black">
               <i class="fas fa-graduation-cap"></i>
             </div>
-            <div class="education-info">
-              <h3 class="education-degree">Bachelor of Technology</h3>
-              <h4 class="education-field">Computer Science</h4>
-              <p class="education-school">JNCT Rewa</p>
-              <div class="education-details">
-                <span class="education-year">2024</span>
-                <span class="education-grade">CGPA: 8.56</span>
+            <div class="">
+              <h3 class="text-xl font-bold mb-1">Bachelor of Technology</h3>
+              <h4 class="text-lg text-gray-600 mb-1">Computer Science</h4>
+              <p class="text-gray-600 mb-3">JNCT Rewa</p>
+              <div class="flex gap-4">
+                <span
+                  class="bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >2024</span
+                >
+                <span
+                  class="bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  >CGPA: 8.56</span
+                >
               </div>
             </div>
           </div>
@@ -461,86 +874,123 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Get In Touch</h2>
-          <div class="section-line"></div>
+    <section id="contact" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+          <div
+            class="w-16 h-1 bg-gradient-to-r from-black to-[#14b8a6] mx-auto rounded mb-8"
+          ></div>
         </div>
-        <div class="contact-content">
+        <div
+          class="contact-content grid grid-cols-1 md:grid-cols-2 gap-12 items-start"
+        >
           <div class="contact-info">
-            <div class="contact-item">
-              <div class="contact-icon">
+            <div
+              class="contact-item bg-white p-4 rounded-lg shadow-sm flex items-center gap-4 mb-4 transition-all duration-300 hover:translate-x-1 hover:shadow-md"
+            >
+              <div
+                class="contact-icon w-12 h-12 bg-gradient-to-r from-black to-[#14b8a6] rounded-full flex items-center justify-center text-white text-lg"
+              >
                 <i class="fas fa-envelope"></i>
               </div>
-              <div class="contact-details">
-                <h4>Email</h4>
-                <p>masoomyadav0901@gmail.com</p>
+              <div class="">
+                <h4 class="font-semibold mb-1">Email</h4>
+                <p class="text-gray-600">masoomyadav0901@gmail.com</p>
               </div>
             </div>
-            <div class="contact-item">
-              <div class="contact-icon">
+            <div
+              class="contact-item bg-white p-4 rounded-lg shadow-sm flex items-center gap-4 mb-4 transition-all duration-300 hover:translate-x-1 hover:shadow-md"
+            >
+              <div
+                class="contact-icon w-12 h-12 bg-gradient-to-r from-black to-[#14b8a6] rounded-full flex items-center justify-center text-white text-lg"
+              >
                 <i class="fas fa-phone"></i>
               </div>
-              <div class="contact-details">
-                <h4>Phone</h4>
-                <p>+91 8878588221</p>
+              <div class="">
+                <h4 class="font-semibold mb-1">Phone</h4>
+                <p class="text-gray-600">+91 8878588221</p>
               </div>
             </div>
-            <div class="contact-item">
-              <div class="contact-icon">
+            <div
+              class="contact-item bg-white p-4 rounded-lg shadow-sm flex items-center gap-4 mb-4 transition-all duration-300 hover:translate-x-1 hover:shadow-md"
+            >
+              <div
+                class="contact-icon w-12 h-12 bg-gradient-to-r from-black to-[#14b8a6] rounded-full flex items-center justify-center text-white text-lg"
+              >
                 <i class="fas fa-map-marker-alt"></i>
               </div>
               <div class="contact-details">
-                <h4>Location</h4>
-                <p>Noida, sector 63 A</p>
+                <h4 class="font-semibold mb-1">Location</h4>
+                <p class="text-gray-600">Noida, sector 63 A</p>
               </div>
             </div>
           </div>
-          <form class="contact-form" id="contact-form">
-            <div class="form-group">
+          <form class="bg-white p-8 rounded-xl shadow-md" id="contact-form">
+            <div class="form-group mb-6">
               <input
                 type="text"
                 id="name"
                 name="name"
                 placeholder="Your Name"
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-md text-base font-sans transition-all duration-300 focus:border-black focus:ring-0"
                 required
               />
-              <span class="form-error" id="name-error"></span>
+              <span
+                class="form-error text-red-500 text-sm mt-1 block"
+                id="name-error"
+              ></span>
             </div>
-            <div class="form-group">
+            <div class="form-group mb-6">
               <input
                 type="email"
                 id="email"
                 name="email"
                 placeholder="Your Email"
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-md text-base font-sans transition-all duration-300 focus:border-black focus:ring-0"
                 required
               />
-              <span class="form-error" id="email-error"></span>
+              <span
+                class="form-error text-red-500 text-sm mt-1 block"
+                id="email-error"
+              ></span>
             </div>
-            <div class="form-group">
+            <div class="form-group mb-6">
               <input
                 type="text"
                 id="subject"
                 name="subject"
                 placeholder="Subject"
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-md text-base font-sans transition-all duration-300 focus:border-black focus:ring-0"
                 required
               />
-              <span class="form-error" id="subject-error"></span>
+              <span
+                class="form-error text-red-500 text-sm mt-1 block"
+                id="subject-error"
+              ></span>
             </div>
-            <div class="form-group">
+            <div class="form-group mb-6">
               <textarea
                 id="message"
                 name="message"
                 placeholder="Your Message"
                 rows="5"
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-md text-base font-sans transition-all duration-300 focus:border-black focus:ring-0"
                 required
               ></textarea>
-              <span class="form-error" id="message-error"></span>
+              <span
+                class="form-error text-red-500 text-sm mt-1 block"
+                id="message-error"
+              ></span>
             </div>
-            <button type="submit" class="btn btn-primary btn-full">
+            <button
+              type="submit"
+              class="btn btn-primary w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-black to-[#4f46e5] text-white font-medium rounded-md shadow-md hover:shadow-lg transition-all duration-300"
+            >
               <span class="btn-text">Send Message</span>
-              <i class="fas fa-paper-plane btn-icon"></i>
+              <i
+                class="fas fa-paper-plane btn-icon transition-transform duration-300"
+              ></i>
             </button>
           </form>
         </div>
@@ -548,23 +998,25 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
+    <footer class="footer bg-gray-900 text-white py-6">
+      <div class="max-w-6xl mx-auto px-4">
+        <div
+          class="footer-content flex flex-col md:flex-row justify-between items-center gap-4"
+        >
           <div class="footer-text">
             <p>&copy; 2025 Masoom Yadav. All rights reserved.</p>
           </div>
-          <div class="social-links">
+          <div class="social-links flex gap-4">
             <a
               href="https://www.linkedin.com/in/masoom-yadav/"
-              class="social-link"
+              class="social-link w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-white transition-all duration-300 hover:bg-black hover:-translate-y-1"
               aria-label="LinkedIn"
             >
               <i class="fab fa-linkedin"></i>
             </a>
             <a
               href="https://github.com/Masoom24"
-              class="social-link"
+              class="social-link w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-white transition-all duration-300 hover:bg-black hover:-translate-y-1"
               aria-label="GitHub"
             >
               <i class="fab fa-github"></i>
@@ -575,7 +1027,11 @@
     </footer>
 
     <!-- Back to Top Button -->
-    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <button
+      class="back-to-top fixed bottom-6 right-6 w-12 h-12 bg-black text-white rounded-full flex items-center justify-center opacity-0 invisible transition-all duration-300 hover:bg-[#4f46e5] hover:-translate-y-1 z-50"
+      id="back-to-top"
+      aria-label="Back to top"
+    >
       <i class="fas fa-chevron-up"></i>
     </button>
 
