@@ -68,13 +68,6 @@
         transition: width 0.3s ease;
       }
 
-      .nav-link:hover::after,
-      .nav-link.active::after {
-        width: 100%;
-      }
-      /*
-            /* .skill-progress {
-              transition: width 2s ease-out; */
       */ .highlight {
         background: linear-gradient(135deg, #ffd700, #ffed4e);
         -webkit-background-clip: text;
@@ -152,55 +145,62 @@
             />
           </a>
         </div>
-        <ul class="hidden md:flex gap-6" id="nav-menu">
+        <ul id="nav-menu" class="hidden md:flex items-center gap-4 lg:gap-6">
           <li class="nav-item">
             <a
               href="#home"
-              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
-              >Home</a
+              class="nav-link p-1 text-sm text-white bg-gradient-to-r from-black to-[#14b8a6] hover:bg-[#0d9488] rounded-full"
             >
+              Home
+            </a>
           </li>
           <li class="nav-item">
             <a
               href="#about"
-              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
-              >About</a
+              class="nav-link p-1 text-sm text-white bg-gradient-to-r from-black to-[#14b8a6] hover:bg-[#0d9488] rounded-full"
             >
+              About
+            </a>
           </li>
           <li class="nav-item">
             <a
               href="#skills"
-              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
-              >Skills</a
+              class="nav-link p-1 text-sm text-white bg-gradient-to-r from-black to-[#14b8a6] hover:bg-[#0d9488] rounded-full"
             >
+              Skills
+            </a>
           </li>
           <li class="nav-item">
             <a
               href="#projects"
-              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
-              >Projects</a
+              class="nav-link p-1 text-sm text-white bg-gradient-to-r from-black to-[#14b8a6] hover:bg-[#0d9488] rounded-full"
             >
+              Projects
+            </a>
           </li>
           <li class="nav-item">
             <a
               href="#experience"
-              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
-              >Experience</a
+              class="nav-link p-1 text-sm text-white bg-gradient-to-r from-black to-[#14b8a6] hover:bg-[#0d9488] rounded-full"
             >
+              Experience
+            </a>
           </li>
           <li class="nav-item">
             <a
               href="#education"
-              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
-              >Education</a
+              class="nav-link p-1 text-sm text-white bg-gradient-to-r from-black to-[#14b8a6] hover:bg-[#0d9488] rounded-full"
             >
+              Education
+            </a>
           </li>
           <li class="nav-item">
             <a
               href="#contact"
-              class="nav-link font-medium text-gray-800 relative transition-all duration-300"
-              >Contact</a
+              class="nav-link p-1 text-sm text-white bg-gradient-to-r from-black to-[#14b8a6] hover:bg-[#0d9488] rounded-full"
             >
+              Contact
+            </a>
           </li>
         </ul>
         <div
@@ -218,11 +218,9 @@
           ></span>
         </div>
       </div>
-
-      <!-- Mobile Menu (hidden by default) -->
       <div
         id="mobile-menu"
-        class="hidden md:hidden absolute top-[70px] left-0 w-full bg-white shadow-md py-4 px-6 transition-all duration-300"
+        class="hidden md:hidden absolute top-[70px] left-0 w-full bg-white py-4 px-6 transition-all"
       >
         <ul class="flex flex-col gap-4">
           <li>
@@ -321,6 +319,7 @@
                   alt="Masoom Yadav"
                 />
               </div>
+
               <div class="w-full h-full absolute">
                 <div
                   class="floating-icon absolute w-14 h-14 bg-white/10 rounded-full flex items-center justify-center text-2xl text-white backdrop-blur"
