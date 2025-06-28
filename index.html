@@ -593,46 +593,58 @@
           <div
             class="project-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
           >
-            <div
-              class="project-image relative h-48 bg-gradient-to-r from-black to-[#14b8a6] flex items-center justify-center overflow-hidden"
-            >
+            <!-- Image Section with Overlay -->
+            <div class="relative h-48 w-full overflow-hidden">
+              <!-- Project Image -->
+              <img
+                src="img (1).png"
+                alt="Job Seeker Platform"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+              />
+
+              <!-- Overlay -->
               <div
-                class="project-overlay absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
+                class="absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
               >
-                <div class="project-links flex gap-4">
+                <div class="flex gap-4">
                   <a
                     href="https://staffing-sigma.vercel.app/"
-                    class="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white transition-all duration-300 hover:bg-[#14b8a6] hover:scale-110"
-                    aria-label="View code"
+                    target="_blank"
+                    class="w-12 h-12 bg-white text-black rounded-full flex items-center justify-center shadow-md hover:bg-[#14b8a6] hover:text-white transition-all duration-300"
+                    aria-label="Live Link"
                   >
-                    <i class="fab fa-github"></i>
+                    <i class="fas fa-link"></i>
                   </a>
                 </div>
               </div>
-              <div class="project-placeholder text-5xl text-white/80">
+
+              <!-- Icon Placeholder (Decorative Icon) -->
+              <div
+                class="absolute inset-0 flex items-center justify-center text-5xl text-white/80 pointer-events-none"
+              >
                 <i class="fas fa-briefcase"></i>
               </div>
             </div>
-            <div class="project-content p-6">
-              <h3 class="project-title text-xl font-semibold mb-2">
-                Job Seeker Platform
-              </h3>
-              <p class="project-description text-gray-600 mb-4">
+
+            <!-- Content Section -->
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Job Seeker Platform</h3>
+              <p class="text-gray-600 mb-4">
                 Built a responsive job-seeking platform using Vite, Tailwind CSS
                 & DaisyUI. Developed key UI components like homepage, listings,
                 cart, etc.
               </p>
-              <div class="project-tech flex flex-wrap gap-2">
+              <div class="flex flex-wrap gap-2">
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
                   >React.js</span
                 >
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
                   >Tailwind CSS</span
                 >
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
                   >DaisyUI</span
                 >
               </div>
@@ -642,45 +654,57 @@
           <div
             class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
           >
-            <div
-              class="relative h-48 bg-gradient-to-r from-black to-[#14b8a6] flex items-center justify-center overflow-hidden"
-            >
+            <!-- Image Section with Overlay -->
+            <div class="relative h-48 w-full overflow-hidden">
+              <!-- Image -->
+              <img
+                src="img (3).png"
+                alt="Real Time Typing Test"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+              />
+
+              <!-- Overlay -->
               <div
                 class="absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
               >
                 <div class="flex gap-4">
                   <a
                     href="https://typing-test-delta-two.vercel.app/"
-                    class="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white transition-all duration-300 hover:bg-[#14b8a6] hover:scale-110"
-                    aria-label="View code"
+                    target="_blank"
+                    class="w-12 h-12 bg-white text-black rounded-full flex items-center justify-center shadow-md hover:bg-[#14b8a6] hover:text-white transition-all duration-300"
+                    aria-label="Live Link"
                   >
-                    <i class="fab fa-github"></i>
+                    <i class="fas fa-link"></i>
                   </a>
                 </div>
               </div>
-              <div class="project-placeholder text-5xl text-white/80">
+
+              <!-- Icon Placeholder (Visible when image fails to load or for decoration) -->
+              <div
+                class="absolute inset-0 flex items-center justify-center text-5xl text-white/80 pointer-events-none"
+              >
                 <i class="fas fa-keyboard"></i>
               </div>
             </div>
-            <div class="project-content p-6">
-              <h3 class="project-title text-xl font-semibold mb-2">
-                Real Time Typing Test
-              </h3>
-              <p class="project-description text-gray-600 mb-4">
+
+            <!-- Content Section -->
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Real Time Typing Test</h3>
+              <p class="text-gray-600 mb-4">
                 Typing speed test with real-time WPM, accuracy, and feedback
                 using Next.js + Tailwind CSS.
               </p>
-              <div class="project-tech flex flex-wrap gap-2">
+              <div class="flex flex-wrap gap-2">
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
                   >Next.js</span
                 >
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
                   >Tailwind CSS</span
                 >
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
                   >JavaScript</span
                 >
               </div>
@@ -690,46 +714,55 @@
           <div
             class="project-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
           >
-            <div
-              class="project-image relative h-48 bg-gradient-to-r from-black to-[#14b8a6] flex items-center justify-center overflow-hidden"
-            >
+            <!-- Project Image with Overlay -->
+            <div class="relative h-48 w-full overflow-hidden">
+              <img
+                src="img (2).png"
+                alt="Task Manager"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+              />
+
+              <!-- Overlay -->
               <div
-                class="project-overlay absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
+                class="absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
               >
-                <div class="project-links flex gap-4">
+                <div class="flex gap-4">
+                  <!-- Live Link Icon -->
                   <a
                     href="https://the-plant-p8bn.vercel.app/"
-                    class="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white transition-all duration-300 hover:bg-[#14b8a6] hover:scale-110"
-                    aria-label="View code"
+                    target="_blank"
+                    class="w-12 h-12 bg-white text-black rounded-full flex items-center justify-center shadow-md hover:bg-[#14b8a6] hover:text-white transition-all duration-300"
+                    aria-label="View Live"
                   >
-                    <i class="fab fa-github"></i>
+                    <i class="fas fa-external-link-alt"></i>
                   </a>
                 </div>
               </div>
-              <div class="project-placeholder text-5xl text-white/80">
-                <i class="fas fa-tasks"></i>
-              </div>
             </div>
-            <div class="project-content p-6">
-              <h3 class="project-title text-xl font-semibold mb-2">
-                Task Manager
-              </h3>
-              <p class="project-description text-gray-600 mb-4">
-                Developed a task manager with state management, reusable
-                components, and workflow features.
+
+            <!-- Project Content -->
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">The Plant</h3>
+              <p class="text-gray-600 mb-4">
+                Developed The Plant, a fully responsive and user-friendly plant
+                shopping website built with Next.js and Tailwind CSS. The
+                platform allows users to browse, explore, and buy various types
+                of plants online. Key features include a clean UI, mobile
+                responsiveness, and dynamic plant listings to enhance the
+                shopping experience.
               </p>
-              <div class="project-tech flex flex-wrap gap-2">
+              <div class="flex flex-wrap gap-2">
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
-                  >React.js</span
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
+                  >Next.js</span
                 >
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
-                  >CSS3</span
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
+                  >Tailwindss</span
                 >
                 <span
-                  class="tech-tag bg-gray-100 text-gray-600 px-3 py-1 rounded text-sm font-medium"
-                  >LocalStorage</span
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
+                  >DaisyUI</span
                 >
               </div>
             </div>
