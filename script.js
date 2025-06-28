@@ -5,14 +5,7 @@ const navMenu = document.getElementById("nav-menu");
 const backToTop = document.getElementById("back-to-top");
 const contactForm = document.getElementById("contact-form");
 
-// Typing animation
 const typingText = document.querySelector(".typing-text");
-const texts = [
-  "Frontend Developer",
-  "React.js Specialist",
-  "UI/UX Enthusiast",
-  "Problem Solver",
-];
 
 let textIndex = 0;
 let charIndex = 0;
@@ -452,16 +445,7 @@ document.documentElement.classList.add("js-enabled");
 
 // Service Worker registration for PWA features (optional)
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", function () {
-    // Uncomment if you want to add service worker
-    // navigator.serviceWorker.register('/sw.js')
-    //     .then(function(registration) {
-    //         console.log('SW registered: ', registration);
-    //     })
-    //     .catch(function(registrationError) {
-    //         console.log('SW registration failed: ', registrationError);
-    //     });
-  });
+  window.addEventListener("load", function () {});
 }
 
 // Add subtle animations to elements as they come into view
@@ -495,7 +479,7 @@ animatedElements.forEach((element) => {
 
 // Add easter egg: Konami code
 let konamiCode = [];
-const konami = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65]; // ↑↑↓↓←→←→BA
+const konami = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65];
 
 document.addEventListener("keydown", function (e) {
   konamiCode.push(e.keyCode);
@@ -525,3 +509,39 @@ const rainbowCSS = `
 const style = document.createElement("style");
 style.textContent = rainbowCSS;
 document.head.appendChild(style);
+
+document.addEventListener("DOMContentLoaded", function () {
+  const mobileMenuButton = document.getElementById("mobile-menu-button");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const navLinks = document.querySelectorAll("#mobile-menu a");
+
+  mobileMenuButton.addEventListener("click", function () {
+    mobileMenu.classList.toggle("hidden");
+
+    // Animate hamburger to X
+    const spans = mobileMenuButton.querySelectorAll("span");
+    if (mobileMenu.classList.contains("hidden")) {
+      // Reset to hamburger
+      spans[0].style.transform = "";
+      spans[1].style.opacity = "";
+      spans[2].style.transform = "";
+    } else {
+      // Transform to X
+      spans[0].style.transform = "translateY(6px) rotate(45deg)";
+      spans[1].style.opacity = "0";
+      spans[2].style.transform = "translateY(-6px) rotate(-45deg)";
+    }
+  });
+
+  // Close mobile menu when a link is clicked
+  navLinks.forEach((link) => {
+    link.addEventListener("click", function () {
+      mobileMenu.classList.add("hidden");
+      // Reset hamburger icon
+      const spans = mobileMenuButton.querySelectorAll("span");
+      spans[0].style.transform = "";
+      spans[1].style.opacity = "";
+      spans[2].style.transform = "";
+    });
+  });
+});
