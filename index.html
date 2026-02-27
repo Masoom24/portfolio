@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Masoom Yadav | Frontend Developer Portfolio</title>
+    <title>Masoom Yadav | Full Stack Developer Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -14,7 +14,6 @@
       rel="stylesheet"
     />
     <style>
-      /* Only keeping essential animations */
       @keyframes float {
         0%,
         100% {
@@ -24,7 +23,6 @@
           transform: translateY(-20px);
         }
       }
-
       @keyframes bounce {
         0%,
         20%,
@@ -40,7 +38,6 @@
           transform: translateY(-5px);
         }
       }
-
       .hero::before {
         content: "";
         position: absolute;
@@ -51,12 +48,10 @@
         background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(255,255,255,0.05)" points="0,0 1000,300 1000,1000 0,700"/></svg>');
         pointer-events: none;
       }
-
       .floating-icon {
         animation: float 3s ease-in-out infinite;
         animation-delay: var(--delay);
       }
-
       .nav-link::after {
         content: "";
         position: absolute;
@@ -67,15 +62,12 @@
         background: #000000;
         transition: width 0.3s ease;
       }
-
-      */ .highlight {
+      .highlight {
         background: linear-gradient(135deg, #ffd700, #ffed4e);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
       }
-
-      /* Timeline specific styles */
       .timeline::before {
         content: "";
         position: absolute;
@@ -86,7 +78,6 @@
         background: #e5e7eb;
         transform: translateX(-50%);
       }
-
       .marker {
         position: absolute;
         top: 0;
@@ -97,21 +88,16 @@
         border: 4px solid white;
         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
       }
-
       .item:nth-child(odd) .marker {
         right: -8px;
       }
-
       .item:nth-child(even) .marker {
         left: -8px;
       }
-
-      /* Responsive timeline */
       @media (max-width: 768px) {
         .timeline::before {
           left: 20px;
         }
-
         .item {
           width: 100%;
           left: 0 !important;
@@ -119,7 +105,6 @@
           padding-right: 0 !important;
           text-align: left !important;
         }
-
         .marker {
           left: 12px !important;
           right: auto !important;
@@ -149,7 +134,7 @@
           <li class="nav-item">
             <a
               href="#home"
-              class="nav-link p-1 text-sm text-black  hover:bg-[#0d9488] rounded-full"
+              class="nav-link p-1 text-sm text-black hover:bg-[#0d9488] rounded-full"
             >
               Home
             </a>
@@ -157,7 +142,7 @@
           <li class="nav-item">
             <a
               href="#about"
-              class="nav-link p-1 text-sm text-black  hover:bg-[#0d9488] rounded-full"
+              class="nav-link p-1 text-sm text-black hover:bg-[#0d9488] rounded-full"
             >
               About
             </a>
@@ -165,7 +150,7 @@
           <li class="nav-item">
             <a
               href="#skills"
-              class="nav-link p-1 text-sm text-black  hover:bg-[#0d9488] rounded-full"
+              class="nav-link p-1 text-sm text-black hover:bg-[#0d9488] rounded-full"
             >
               Skills
             </a>
@@ -173,7 +158,7 @@
           <li class="nav-item">
             <a
               href="#projects"
-              class="nav-link p-1 text-sm text-black  hover:bg-[#0d9488] rounded-full"
+              class="nav-link p-1 text-sm text-black hover:bg-[#0d9488] rounded-full"
             >
               Projects
             </a>
@@ -181,7 +166,7 @@
           <li class="nav-item">
             <a
               href="#experience"
-              class="nav-link p-1 text-sm text-black  hover:bg-[#0d9488] rounded-full"
+              class="nav-link p-1 text-sm text-black hover:bg-[#0d9488] rounded-full"
             >
               Experience
             </a>
@@ -197,7 +182,7 @@
           <li class="nav-item">
             <a
               href="#contact"
-              class="nav-link p-1 text-sm text-black  hover:bg-[#0d9488] rounded-full"
+              class="nav-link p-1 text-sm text-black hover:bg-[#0d9488] rounded-full"
             >
               Contact
             </a>
@@ -275,6 +260,7 @@
         </ul>
       </div>
     </nav>
+
     <!-- Hero Section -->
     <section
       id="home"
@@ -287,9 +273,7 @@
               Hello, I'm <span class="highlight">Masoom Yadav</span>
             </h1>
             <p class="text-lg md:text-xl mb-8 opacity-90 leading-relaxed">
-              A passionate Frontend Developer skilled in React, Next.js, and
-              UI/UX Design, dedicated to creating responsive and scalable web
-              applications.
+              A Full Stack Developer specializing in React, Next.js, and Node.js, with a passion for building scalable, user-centric web applications and AI-driven solutions.
             </p>
             <div class="flex gap-4 flex-wrap">
               <a
@@ -319,7 +303,6 @@
                   alt="Masoom Yadav"
                 />
               </div>
-
               <div class="w-full h-full absolute">
                 <div
                   class="floating-icon absolute w-14 h-14 bg-white/10 rounded-full flex items-center justify-center text-2xl text-white backdrop-blur"
@@ -371,34 +354,26 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
           <div class="md:col-span-2">
             <p class="text-lg text-gray-600 mb-8 leading-relaxed">
-              I am a Computer Science graduate with a passion for building
-              responsive and scalable frontend applications using modern
-              frameworks and tools. With experience in the modern UI libraries,
-              I focus on creating user-friendly interfaces that provide
-              exceptional user experiences.
+              I am a Full Stack Developer with expertise in modern web technologies, AI integration, and scalable backend systems. I specialize in building responsive, high-performance applications using React, Next.js, Node.js, and MongoDB. My focus is on creating intuitive user experiences and leveraging AI to solve real-world problems.
             </p>
           </div>
           <div class="about-image">
             <div
               class="bg-white p-6 rounded-xl shadow-md text-center transition-all duration-300 hover:-translate-y-2.5 hover:shadow-lg"
             >
-              <!-- Image Section -->
               <div class="flex justify-center mb-4">
                 <img
                   src="images (1).png"
-                  alt="Frontend Development"
+                  alt="Full Stack Development"
                   class="w-20 h-20 object-contain"
                 />
               </div>
-
-              <!-- Text Content -->
               <div class="card-content">
                 <h3 class="text-xl font-semibold text-gray-800 mb-2">
-                  Frontend Development
+                  Full Stack Development
                 </h3>
                 <p class="text-gray-600 text-sm leading-relaxed">
-                  Creating beautiful and functional user interfaces using modern
-                  web technologies.
+                  Building end-to-end solutions with modern frameworks and AI-driven features.
                 </p>
               </div>
             </div>
@@ -417,6 +392,7 @@
           ></div>
         </div>
         <div class="grid gap-12">
+          <!-- Frontend -->
           <div class="skill-category">
             <h3 class="text-2xl font-semibold text-center mb-6">
               Frontend Technologies
@@ -428,14 +404,8 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fab fa-html5 text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">HTML5</h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[95%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">HTML5</h4>
+                <p class="text-sm text-gray-600 text-center">Semantic, Accessible Markup</p>
               </div>
               <div
                 class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
@@ -443,14 +413,8 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fab fa-css3-alt text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">CSS3</h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[90%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">CSS3</h4>
+                <p class="text-sm text-gray-600 text-center">Responsive, Animated Designs</p>
               </div>
               <div
                 class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
@@ -458,16 +422,8 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fab fa-js text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">
-                  JavaScript
-                </h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[85%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">JavaScript (ES6+)</h4>
+                <p class="text-sm text-gray-600 text-center">Dynamic, Interactive Web Apps</p>
               </div>
               <div
                 class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
@@ -475,14 +431,8 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fab fa-react text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">React.js</h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[88%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">React.js</h4>
+                <p class="text-sm text-gray-600 text-center">Component-Based Architecture</p>
               </div>
               <div
                 class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
@@ -490,14 +440,8 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fas fa-rocket text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">Next.js</h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[82%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">Next.js</h4>
+                <p class="text-sm text-gray-600 text-center">SSR, SSG, ISR</p>
               </div>
               <div
                 class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
@@ -505,19 +449,13 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fas fa-wind text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">
-                  Tailwind CSS
-                </h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[90%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">Tailwind CSS</h4>
+                <p class="text-sm text-gray-600 text-center">Utility-First Styling</p>
               </div>
             </div>
           </div>
+
+          <!-- Backend & Tools -->
           <div class="skill-category">
             <h3 class="text-2xl font-semibold text-center mb-6">
               Backend & Tools
@@ -529,14 +467,8 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fab fa-node-js text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">Node.js</h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[80%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">Node.js</h4>
+                <p class="text-sm text-gray-600 text-center">Scalable Server-Side Apps</p>
               </div>
               <div
                 class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
@@ -544,16 +476,8 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fas fa-server text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">
-                  Express.js
-                </h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[75%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">Express.js</h4>
+                <p class="text-sm text-gray-600 text-center">RESTful API Development</p>
               </div>
               <div
                 class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
@@ -561,14 +485,8 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fas fa-database text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">MongoDB</h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[70%]"
-                  ></div> -->
-                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">MongoDB</h4>
+                <p class="text-sm text-gray-600 text-center">NoSQL Database Design</p>
               </div>
               <div
                 class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
@@ -576,14 +494,26 @@
                 <div class="skill-icon text-center mb-4">
                   <i class="fab fa-git-alt text-5xl text-black"></i>
                 </div>
-                <h4 class="text-lg font-semibold text-center mb-4">Git</h4>
-                <div
-                  class="skill- bg-gray-100 h-2 rounded-full overflow-hidden"
-                >
-                  <!-- <div
-                    class="skill-progress h-full bg-gradient-to-r from-black to-[#14b8a6] rounded w-[85%]"
-                  ></div> -->
+                <h4 class="text-lg font-semibold text-center mb-2">Git</h4>
+                <p class="text-sm text-gray-600 text-center">Version Control</p>
+              </div>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fas fa-robot text-5xl text-black"></i>
                 </div>
+                <h4 class="text-lg font-semibold text-center mb-2">AI Integration</h4>
+                <p class="text-sm text-gray-600 text-center">Prompt Engineering, APIs</p>
+              </div>
+              <div
+                class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+              >
+                <div class="skill-icon text-center mb-4">
+                  <i class="fas fa-cloud text-5xl text-black"></i>
+                </div>
+                <h4 class="text-lg font-semibold text-center mb-2">REST APIs</h4>
+                <p class="text-sm text-gray-600 text-center">Backend-Frontend Communication</p>
               </div>
             </div>
           </div>
@@ -601,19 +531,16 @@
           ></div>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Job Seeker Platform -->
           <div
             class="project-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
           >
-            <!-- Image Section with Overlay -->
             <div class="relative h-48 w-full overflow-hidden">
-              <!-- Project Image -->
               <img
                 src="img (1).png"
                 alt="Job Seeker Platform"
                 class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
               />
-
-              <!-- Overlay -->
               <div
                 class="absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
               >
@@ -628,22 +555,16 @@
                   </a>
                 </div>
               </div>
-
-              <!-- Icon Placeholder (Decorative Icon) -->
               <div
                 class="absolute inset-0 flex items-center justify-center text-5xl text-white/80 pointer-events-none"
               >
                 <i class="fas fa-briefcase"></i>
               </div>
             </div>
-
-            <!-- Content Section -->
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2">Job Seeker Platform</h3>
               <p class="text-gray-600 mb-4">
-                Built a responsive job-seeking platform using Vite, Tailwind CSS
-                & DaisyUI. Developed key UI components like homepage, listings,
-                cart, etc.
+                Built a responsive job-seeking platform using Vite, Tailwind CSS & DaisyUI. Developed key UI components like homepage, listings, and cart.
               </p>
               <div class="flex flex-wrap gap-2">
                 <span
@@ -662,19 +583,16 @@
             </div>
           </div>
 
+          <!-- Real Time Typing Test -->
           <div
             class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
           >
-            <!-- Image Section with Overlay -->
             <div class="relative h-48 w-full overflow-hidden">
-              <!-- Image -->
               <img
                 src="img (3).png"
                 alt="Real Time Typing Test"
                 class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
               />
-
-              <!-- Overlay -->
               <div
                 class="absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
               >
@@ -689,21 +607,16 @@
                   </a>
                 </div>
               </div>
-
-              <!-- Icon Placeholder (Visible when image fails to load or for decoration) -->
               <div
                 class="absolute inset-0 flex items-center justify-center text-5xl text-white/80 pointer-events-none"
               >
                 <i class="fas fa-keyboard"></i>
               </div>
             </div>
-
-            <!-- Content Section -->
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2">Real Time Typing Test</h3>
               <p class="text-gray-600 mb-4">
-                Typing speed test with real-time WPM, accuracy, and feedback
-                using Next.js + Tailwind CSS.
+                Typing speed test with real-time WPM, accuracy, and feedback using Next.js + Tailwind CSS.
               </p>
               <div class="flex flex-wrap gap-2">
                 <span
@@ -722,23 +635,20 @@
             </div>
           </div>
 
+          <!-- The Plant -->
           <div
             class="project-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-lg"
           >
-            <!-- Project Image with Overlay -->
             <div class="relative h-48 w-full overflow-hidden">
               <img
                 src="img (2).png"
                 alt="Task Manager"
                 class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
               />
-
-              <!-- Overlay -->
               <div
                 class="absolute inset-0 bg-black/80 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300"
               >
                 <div class="flex gap-4">
-                  <!-- Live Link Icon -->
                   <a
                     href="https://the-plant-p8bn.vercel.app/"
                     target="_blank"
@@ -750,17 +660,10 @@
                 </div>
               </div>
             </div>
-
-            <!-- Project Content -->
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2">The Plant</h3>
               <p class="text-gray-600 mb-4">
-                Developed The Plant, a fully responsive and user-friendly plant
-                shopping website built with Next.js and Tailwind CSS. The
-                platform allows users to browse, explore, and buy various types
-                of plants online. Key features include a clean UI, mobile
-                responsiveness, and dynamic plant listings to enhance the
-                shopping experience.
+                Developed The Plant, a fully responsive plant shopping website with Next.js and Tailwind CSS. Features include dynamic listings and mobile responsiveness.
               </p>
               <div class="flex flex-wrap gap-2">
                 <span
@@ -769,7 +672,7 @@
                 >
                 <span
                   class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
-                  >Tailwindss</span
+                  >Tailwind CSS</span
                 >
                 <span
                   class="bg-gray-100 text-gray-700 px-3 py-1 rounded text-sm font-medium"
@@ -781,6 +684,7 @@
         </div>
       </div>
     </section>
+
     <!-- Experience Section -->
     <section id="experience" class="py-16 bg-gray-100">
       <div class="max-w-6xl mx-auto px-4">
@@ -792,19 +696,59 @@
         </div>
 
         <div class="flex flex-wrap justify-center gap-8">
-          <!-- Card 1 -->
+          <!-- Volvrit IT Solution -->
           <div
             class="w-full md:w-[300px] bg-white p-6 rounded-lg shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
           >
             <div class="text-black font-semibold text-sm mb-2">
-              Mar 2025 – May 2025
+              July 2025 – Present
             </div>
-            <h3 class="text-lg font-semibold mb-1">Frontend Developer</h3>
-            <h4 class="text-gray-600 mb-3">Media Tech Temple</h4>
-            <p class="text-gray-600 mb-3 leading-relaxed">
-              Developed 70% of UI using Next.js, Tailwind, DaisyUI and ShadCn.
-              Built typing test feature improving engagement by 35%.
-            </p>
+            <h3 class="text-lg font-semibold mb-1">Software Development Engineer (SDE)</h3>
+            <h4 class="text-gray-600 mb-3">Volvrit IT Solution, New Delhi</h4>
+            <ul class="text-gray-600 mb-3 leading-relaxed list-disc pl-4">
+              <li>Developed and integrated **scalable RESTful APIs** using Node.js, Express.js, and MongoDB for AI-powered products.</li>
+              <li>Built full-stack features for **Resume Builder & Interview Preparation Platform**, serving **1000+ active users**.</li>
+              <li>Implemented **AI-driven resume enhancement** and **interview question generation**, improving user engagement by **35%**.</li>
+              <li>Integrated **Agora SDK** for real-time audio/video calling and **Razorpay/Stripe** for secure payments.</li>
+            </ul>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >Node.js</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >Express.js</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >MongoDB</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >AI Integration</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >REST APIs</span
+              >
+            </div>
+          </div>
+
+          <!-- Media Tech Temple -->
+          <div
+            class="w-full md:w-[300px] bg-white p-6 rounded-lg shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+          >
+            <div class="text-black font-semibold text-sm mb-2">
+              Jan 2025 – June 2025
+            </div>
+            <h3 class="text-lg font-semibold mb-1">Software Development Engineer (SDE)</h3>
+            <h4 class="text-gray-600 mb-3">Media Tech Temple, Bharaput</h4>
+            <ul class="text-gray-600 mb-3 leading-relaxed list-disc pl-4">
+              <li>Developed **70% of the responsive UI** using Next.js and Tailwind CSS, optimizing performance and user experience.</li>
+              <li>Built an **interactive typing test module** with real-time WPM/accuracy tracking, increasing engagement by **35%**.</li>
+              <li>Designed a **real-time chat system** and **AI-powered chatbot** using WebSocket-based communication.</li>
+            </ul>
             <div class="flex flex-wrap gap-2">
               <span
                 class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
@@ -816,64 +760,41 @@
               >
               <span
                 class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
-                >ShadCn</span
+                >WebSocket</span
+              >
+              <span
+                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
+                >AI Chatbot</span
               >
             </div>
           </div>
 
-          <!-- Card 2 -->
-          <div
-            class="w-full md:w-[300px] bg-white p-6 rounded-lg shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
-          >
-            <div class="text-black font-semibold text-sm mb-2">
-              Dec 2024 – Feb 2025
-            </div>
-            <h3 class="text-lg font-semibold mb-1">Frontend Intern</h3>
-            <h4 class="text-gray-600 mb-3">The SKY INFORMATION TECH</h4>
-            <p class="text-gray-600 mb-3 leading-relaxed">
-              Built features, integrated APIs, improved UI & performance.
-            </p>
-            <div class="flex flex-wrap gap-2">
-              <span
-                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
-                >React.js</span
-              >
-              <span
-                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
-                >API Integration</span
-              >
-              <span
-                class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
-                >Performance</span
-              >
-            </div>
-          </div>
-
-          <!-- Card 3 -->
+          <!-- Ypsilon IT Solution -->
           <div
             class="w-full md:w-[300px] bg-white p-6 rounded-lg shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
           >
             <div class="text-black font-semibold text-sm mb-2">
               Apr 2024 – Oct 2024
             </div>
-            <h3 class="text-lg font-semibold mb-1">MERN Stack Intern</h3>
-            <h4 class="text-gray-600 mb-3">Universal Informatics</h4>
-            <p class="text-gray-600 mb-3 leading-relaxed">
-              Developed frontend with React.js, integrated with Node.js &
-              Express.js backend.
-            </p>
+            <h3 class="text-lg font-semibold mb-1">Full Stack Developer Intern</h3>
+            <h4 class="text-gray-600 mb-3">Ypsilon IT Solution, Indore</h4>
+            <ul class="text-gray-600 mb-3 leading-relaxed list-disc pl-4">
+              <li>Developed **70% of the responsive UI** using Next.js and Tailwind CSS, focusing on performance and UX.</li>
+              <li>Built a **typing test module** with real-time feedback, increasing user engagement by **35%**.</li>
+              <li>Implemented a **real-time chat system** and **AI chatbot** for seamless user interaction.</li>
+            </ul>
             <div class="flex flex-wrap gap-2">
               <span
                 class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
-                >React.js</span
+                >Next.js</span
               >
               <span
                 class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
-                >Node.js</span
+                >Tailwind CSS</span
               >
               <span
                 class="bg-black text-white px-3 py-1 rounded text-xs font-medium"
-                >Express.js</span
+                >AI Integration</span
               >
             </div>
           </div>
@@ -966,7 +887,7 @@
               </div>
               <div class="contact-details">
                 <h4 class="font-semibold mb-1">Location</h4>
-                <p class="text-gray-600">Noida, sector 63 A</p>
+                <p class="text-gray-600">Noida, Sector 63 A</p>
               </div>
             </div>
           </div>
@@ -1048,7 +969,7 @@
           class="footer-content flex flex-col md:flex-row justify-between items-center gap-4"
         >
           <div class="footer-text">
-            <p>&copy; 2025 Masoom Yadav. All rights reserved.</p>
+            <p>&copy; 2026 Masoom Yadav. All rights reserved.</p>
           </div>
           <div class="social-links flex gap-4">
             <a
